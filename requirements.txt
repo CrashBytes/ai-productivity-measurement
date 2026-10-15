@@ -1,21 +1,21 @@
 # Core dependencies
-fastapi==0.142.2
+fastapi==0.143.1
 uvicorn[standard]==0.54.0
-pydantic==2.13.5
+pydantic==2.14.1
 python-dotenv==1.2.4
 
 # Database
 psycopg2-binary==2.9.13
-sqlalchemy==2.1.1
+sqlalchemy==2.1.4
 alembic==1.20.0
 
 # Data processing
 pandas==3.0.6
-numpy==2.5.3
+numpy==2.5.4
 
 # Async support
 aiofiles==25.1.0
-asyncpg==0.31.0
+asyncpg==0.32.0
 
 # API and validation
 python-multipart==0.0.32
@@ -30,15 +30,15 @@ pytest==9.1.1
 pytest-asyncio==1.4.0
 pytest-cov==7.1.0
 httpx==0.28.1
-faker==40.40.0
-locust==2.46.6
+faker==40.43.0
+locust==2.46.7
 
 # Development tools
-black==26.5.1
+black==26.10.1
 isort==9.0.2
 flake8==7.4.1
-mypy==2.3.1
-pre-commit==4.6.2
+mypy==2.4.0
+pre-commit==4.7.0
 
 # Optional: Redis for caching
 redis==8.1.0
@@ -52,7 +52,7 @@ jinja2==3.1.6
 
 # Date/time utilities
 python-dateutil==2.9.0.post0
-pytz==2026.4
+pytz==2026.5
 
 # Security
 cryptography==50.0.2
